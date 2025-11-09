@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="17701" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="RL6-7l-4zD">
+    <device id="retina4_0" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="17703"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="collection view cell content view" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Navigation Controller-->
+        <scene sceneID="h3p-dh-noj">
+            <objects>
+                <navigationController toolbarHidden="NO" id="RL6-7l-4zD" sceneMemberID="viewController">
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" id="Rhe-AV-Qaq">
+                        <rect key="frame" x="0.0" y="0.0" width="320" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <toolbar key="toolbar" opaque="NO" clearsContextBeforeDrawing="NO" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" id="bGT-IH-qei">
+                        <rect key="frame" x="0.0" y="524" width="320" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </toolbar>
+                    <connections>
+                        <segue destination="NGA-0O-9tq" kind="relationship" relationship="rootViewController" id="L7Q-ao-cVl"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="kpj-9g-d4c" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-702" y="138"/>
+        </scene>
+        <!--Detail View Controller-->
+        <scene sceneID="TaR-dj-gs7">
+            <objects>
+                <collectionViewController id="NGA-0O-9tq" customClass="DetailViewController" customModule="Botter_Chat" customModuleProvider="target" sceneMemberID="viewController">
+                    <collectionView key="view" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" dataMode="prototypes" id="YMp-vw-4aS">
+                        <rect key="frame" x="0.0" y="0.0" width="320" height="568"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <collectionViewFlowLayout key="collectionViewLayout" automaticEstimatedItemSize="YES" minimumLineSpacing="10" minimumInteritemSpacing="10" id="tae-5e-oAL">
+                            <size key="itemSize" width="319" height="54"/>
+                            <size key="headerReferenceSize" width="0.0" height="0.0"/>
+                            <size key="footerReferenceSize" width="0.0" height="0.0"/>
+                            <inset key="sectionInset" minX="0.0" minY="0.0" maxX="0.0" maxY="0.0"/>
+                        </collectionViewFlowLayout>
+                        <cells>
+                            <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="Cell" id="m4J-R8-4dG" customClass="MessageCell">
+                                <rect key="frame" x="0.5" y="0.0" width="319" height="54"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <collectionViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" id="WzX-Rt-nkn">
+                                    <rect key="frame" x="0.0" y="0.0" width="319" height="54"/>
+                                    <autoresizingMask key="autoresizingMask"/>
+                                    <subviews>
+                                        <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="64j-e1-XIO">
+                                            <rect key="frame" x="0.0" y="0.0" width="54" height="54"/>
+                                            <constraints>
+                                                <constraint firstAttribute="width" secondItem="64j-e1-XIO" secondAttribute="height" multiplier="1:1" id="28k-0a-Et8"/>
+                                            </constraints>
+                                        </imageView>
+                                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="adfsasdfasdfasdfasdfjahgsdjagfsdjagydf" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="muT-GU-0Bf">
+                                            <rect key="frame" x="62" y="16.5" width="228" height="21"/>
+                                            <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                            <nil key="textColor"/>
+                                            <nil key="highlightedColor"/>
+                                        </label>
+                                    </subviews>
+                                    <constraints>
+                                        <constraint firstAttribute="bottom" secondItem="64j-e1-XIO" secondAttribute="bottom" id="2Xs-IU-6fC"/>
+                                        <constraint firstItem="muT-GU-0Bf" firstAttribute="leading" secondItem="64j-e1-XIO" secondAttribute="trailing" constant="8" symbolic="YES" id="3Ae-xy-QU3"/>
+                                        <constraint firstAttribute="trailing" relation="greaterThanOrEqual" secondItem="muT-GU-0Bf" secondAttribute="trailing" constant="20" symbolic="YES" id="De3-um-98B"/>
+                                        <constraint firstItem="muT-GU-0Bf" firstAttribute="top" secondItem="WzX-Rt-nkn" secondAttribute="top" constant="16.5" id="JcP-KP-IXa"/>
+                                        <constraint firstAttribute="bottom" secondItem="muT-GU-0Bf" secondAttribute="bottom" constant="16.5" id="awW-Nk-r8a"/>
+                                        <constraint firstItem="64j-e1-XIO" firstAttribute="leading" secondItem="WzX-Rt-nkn" secondAttribute="leading" id="fnx-Ow-jkQ"/>
+                                        <constraint firstItem="64j-e1-XIO" firstAttribute="top" secondItem="WzX-Rt-nkn" secondAttribute="top" id="v19-2k-cRb"/>
+                                    </constraints>
+                                </collectionViewCellContentView>
+                                <size key="customSize" width="319" height="54"/>
+                                <connections>
+                                    <outlet property="massege" destination="muT-GU-0Bf" id="0fJ-sw-qCN"/>
+                                    <outlet property="myImageView" destination="64j-e1-XIO" id="6cD-On-O84"/>
+                                </connections>
+                            </collectionViewCell>
+                        </cells>
+                        <connections>
+                            <outlet property="dataSource" destination="NGA-0O-9tq" id="sVR-aZ-dmM"/>
+                            <outlet property="delegate" destination="NGA-0O-9tq" id="AE2-bK-2m8"/>
+                        </connections>
+                    </collectionView>
+                    <toolbarItems>
+                        <barButtonItem style="plain" id="DwH-f0-wqt">
+                            <textField key="customView" opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="メッセージ" textAlignment="natural" minimumFontSize="17" id="265-Hu-jZF">
+                                <rect key="frame" x="16" y="10" width="237" height="34"/>
+                                <autoresizingMask key="autoresizingMask" widthSizable="YES"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits"/>
+                            </textField>
+                        </barButtonItem>
+                        <barButtonItem title="送信" style="done" id="IrL-xq-7Vn">
+                            <connections>
+                                <action selector="send:" destination="NGA-0O-9tq" id="LbV-fw-bxD"/>
+                            </connections>
+                        </barButtonItem>
+                    </toolbarItems>
+                    <navigationItem key="navigationItem" id="Nex-u8-azS">
+                        <nil key="title"/>
+                        <barButtonItem key="leftBarButtonItem" title="画像を送信" id="OrM-Gg-Q17">
+                            <connections>
+                                <action selector="didSelectCamera:" destination="NGA-0O-9tq" id="cGy-XQ-gk8"/>
+                            </connections>
+                        </barButtonItem>
+                    </navigationItem>
+                    <simulatedToolbarMetrics key="simulatedBottomBarMetrics"/>
+                    <connections>
+                        <outlet property="massegeField" destination="265-Hu-jZF" id="fTg-jl-jnb"/>
+                    </connections>
+                </collectionViewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="9EY-v4-9p2" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="82.5" y="135.21126760563379"/>
+        </scene>
+    </scenes>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

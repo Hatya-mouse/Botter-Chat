@@ -1,0 +1,789 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 50;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		2120F7432452CB880014609B /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2120F7422452CB880014609B /* AppDelegate.swift */; };
+		2120F7452452CB880014609B /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2120F7442452CB880014609B /* SceneDelegate.swift */; };
+		2120F7492452CB880014609B /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2120F7482452CB880014609B /* ViewController.swift */; };
+		2120F74C2452CB880014609B /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 2120F74A2452CB880014609B /* Main.storyboard */; };
+		2120F74E2452CB8A0014609B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 2120F74D2452CB8A0014609B /* Assets.xcassets */; };
+		2120F7512452CB8A0014609B /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 2120F74F2452CB8A0014609B /* LaunchScreen.storyboard */; };
+		212B0D4C246507DF00A0C9C6 /* ボッター.png in Resources */ = {isa = PBXBuildFile; fileRef = 212B0D4A246507DF00A0C9C6 /* ボッター.png */; };
+		212B0D4D246507DF00A0C9C6 /* あなた.png in Resources */ = {isa = PBXBuildFile; fileRef = 212B0D4B246507DF00A0C9C6 /* あなた.png */; };
+		214D166F25AC4B3D001F4D74 /* の.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D160C25AC4B3D001F4D74 /* の.aif */; };
+		214D167025AC4B3D001F4D74 /* ゃ.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D160D25AC4B3D001F4D74 /* ゃ.aif */; };
+		214D167125AC4B3D001F4D74 /* 分.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D160E25AC4B3D001F4D74 /* 分.aif */; };
+		214D167225AC4B3D001F4D74 /* ぶ.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D160F25AC4B3D001F4D74 /* ぶ.aif */; };
+		214D167325AC4B3D001F4D74 /* ぐ.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D161025AC4B3D001F4D74 /* ぐ.aif */; };
+		214D167425AC4B3D001F4D74 /* も.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D161125AC4B3D001F4D74 /* も.aif */; };
+		214D167525AC4B3E001F4D74 /* へ.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D161225AC4B3D001F4D74 /* へ.aif */; };
+		214D167625AC4B3E001F4D74 /* は.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D161325AC4B3D001F4D74 /* は.aif */; };
+		214D167725AC4B3E001F4D74 /* ね.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D161425AC4B3D001F4D74 /* ね.aif */; };
+		214D167825AC4B3E001F4D74 /* む.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D161525AC4B3D001F4D74 /* む.aif */; };
+		214D167925AC4B3E001F4D74 /* ぷ.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D161625AC4B3D001F4D74 /* ぷ.aif */; };
+		214D167A25AC4B3E001F4D74 /* め.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D161725AC4B3D001F4D74 /* め.aif */; };
+		214D167B25AC4B3E001F4D74 /* ほ.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D161825AC4B3D001F4D74 /* ほ.aif */; };
+		214D167C25AC4B3E001F4D74 /* ぬ.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D161925AC4B3D001F4D74 /* ぬ.aif */; };
+		214D167D25AC4B3E001F4D74 /* み.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D161A25AC4B3D001F4D74 /* み.aif */; };
+		214D167E25AC4B3E001F4D74 /* と.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D161B25AC4B3D001F4D74 /* と.aif */; };
+		214D167F25AC4B3E001F4D74 /* を.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D161C25AC4B3D001F4D74 /* を.aif */; };
+		214D168025AC4B3E001F4D74 /* 8.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D161D25AC4B3D001F4D74 /* 8.aif */; };
+		214D168125AC4B3E001F4D74 /* ゅ.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D161E25AC4B3D001F4D74 /* ゅ.aif */; };
+		214D168225AC4B3E001F4D74 /* べ.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D161F25AC4B3D001F4D74 /* べ.aif */; };
+		214D168325AC4B3E001F4D74 /* 9.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D162025AC4B3D001F4D74 /* 9.aif */; };
+		214D168425AC4B3E001F4D74 /* や.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D162125AC4B3D001F4D74 /* や.aif */; };
+		214D168525AC4B3E001F4D74 /* ん.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D162225AC4B3D001F4D74 /* ん.aif */; };
+		214D168625AC4B3E001F4D74 /* じ.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D162325AC4B3D001F4D74 /* じ.aif */; };
+		214D168725AC4B3E001F4D74 /* ま.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D162425AC4B3D001F4D74 /* ま.aif */; };
+		214D168825AC4B3E001F4D74 /* に.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D162525AC4B3D001F4D74 /* に.aif */; };
+		214D168925AC4B3E001F4D74 /* ゆ.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D162625AC4B3D001F4D74 /* ゆ.aif */; };
+		214D168A25AC4B3E001F4D74 /* ぺ.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D162725AC4B3D001F4D74 /* ぺ.aif */; };
+		214D168B25AC4B3E001F4D74 /* ぢ.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D162825AC4B3D001F4D74 /* ぢ.aif */; };
+		214D168C25AC4B3E001F4D74 /* ぜ.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D162925AC4B3D001F4D74 /* ぜ.aif */; };
+		214D168D25AC4B3E001F4D74 /* ょ.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D162A25AC4B3D001F4D74 /* ょ.aif */; };
+		214D168E25AC4B3E001F4D74 /* な.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D162B25AC4B3D001F4D74 /* な.aif */; };
+		214D168F25AC4B3E001F4D74 /* せ.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D162C25AC4B3D001F4D74 /* せ.aif */; };
+		214D169025AC4B3E001F4D74 /* 9\.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D162D25AC4B3D001F4D74 /* 9\.aif */; };
+		214D169125AC4B3E001F4D74 /* き.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D162E25AC4B3D001F4D74 /* き.aif */; };
+		214D169225AC4B3E001F4D74 /* く.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D162F25AC4B3D001F4D74 /* く.aif */; };
+		214D169325AC4B3E001F4D74 /* で.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D163025AC4B3D001F4D74 /* で.aif */; };
+		214D169425AC4B3E001F4D74 /* す.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D163125AC4B3D001F4D74 /* す.aif */; };
+		214D169525AC4B3E001F4D74 /* お.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D163225AC4B3D001F4D74 /* お.aif */; };
+		214D169625AC4B3E001F4D74 /* そ.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D163325AC4B3D001F4D74 /* そ.aif */; };
+		214D169725AC4B3E001F4D74 /* び.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D163425AC4B3D001F4D74 /* び.aif */; };
+		214D169825AC4B3E001F4D74 /* ぞ.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D163525AC4B3D001F4D74 /* ぞ.aif */; };
+		214D169925AC4B3E001F4D74 /* か.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D163625AC4B3D001F4D74 /* か.aif */; };
+		214D169A25AC4B3E001F4D74 /* ぉ.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D163725AC4B3D001F4D74 /* ぉ.aif */; };
+		214D169B25AC4B3E001F4D74 /* ぴ.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D163825AC4B3D001F4D74 /* ぴ.aif */; };
+		214D169C25AC4B3E001F4D74 /* げ.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D163925AC4B3D001F4D74 /* げ.aif */; };
+		214D169D25AC4B3E001F4D74 /* た.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D163A25AC4B3D001F4D74 /* た.aif */; };
+		214D169E25AC4B3E001F4D74 /* え.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D163B25AC4B3D001F4D74 /* え.aif */; };
+		214D169F25AC4B3E001F4D74 /* ぅ.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D163C25AC4B3D001F4D74 /* ぅ.aif */; };
+		214D16A025AC4B3E001F4D74 /* 秒.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D163D25AC4B3D001F4D74 /* 秒.aif */; };
+		214D16A125AC4B3E001F4D74 /* ど.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D163E25AC4B3D001F4D74 /* ど.aif */; };
+		214D16A225AC4B3E001F4D74 /* こ.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D163F25AC4B3D001F4D74 /* こ.aif */; };
+		214D16A325AC4B3E001F4D74 /* い.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D164025AC4B3D001F4D74 /* い.aif */; };
+		214D16A425AC4B3E001F4D74 /* う.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D164125AC4B3D001F4D74 /* う.aif */; };
+		214D16A525AC4B3E001F4D74 /* け.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D164225AC4B3D001F4D74 /* け.aif */; };
+		214D16A625AC4B3E001F4D74 /* が.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D164325AC4B3D001F4D74 /* が.aif */; };
+		214D16A725AC4B3E001F4D74 /* 日.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D164425AC4B3D001F4D74 /* 日.aif */; };
+		214D16A825AC4B3E001F4D74 /* づ.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D164525AC4B3D001F4D74 /* づ.aif */; };
+		214D16A925AC4B3E001F4D74 /* ぇ.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D164625AC4B3D001F4D74 /* ぇ.aif */; };
+		214D16AA25AC4B3E001F4D74 /* ぃ.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D164725AC4B3D001F4D74 /* ぃ.aif */; };
+		214D16AB25AC4B3E001F4D74 /* だ.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D164825AC4B3D001F4D74 /* だ.aif */; };
+		214D16AC25AC4B3E001F4D74 /* あ.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D164925AC4B3D001F4D74 /* あ.aif */; };
+		214D16AD25AC4B3E001F4D74 /* 年.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D164A25AC4B3D001F4D74 /* 年.aif */; };
+		214D16AE25AC4B3E001F4D74 /* さ.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D164B25AC4B3D001F4D74 /* さ.aif */; };
+		214D16AF25AC4B3E001F4D74 /* し.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D164C25AC4B3D001F4D74 /* し.aif */; };
+		214D16B025AC4B3E001F4D74 /* ご.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D164D25AC4B3D001F4D74 /* ご.aif */; };
+		214D16B125AC4B3E001F4D74 /* MySpeek.swift in Sources */ = {isa = PBXBuildFile; fileRef = 214D164E25AC4B3D001F4D74 /* MySpeek.swift */; };
+		214D16B225AC4B3E001F4D74 /* ゔ.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D164F25AC4B3D001F4D74 /* ゔ.aif */; };
+		214D16B325AC4B3E001F4D74 /* ぁ.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D165025AC4B3D001F4D74 /* ぁ.aif */; };
+		214D16B425AC4B3E001F4D74 /* 時.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D165125AC4B3D001F4D74 /* 時.aif */; };
+		214D16B525AC4B3E001F4D74 /* り.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D165225AC4B3D001F4D74 /* り.aif */; };
+		214D16B625AC4B3E001F4D74 /* 7.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D165325AC4B3D001F4D74 /* 7.aif */; };
+		214D16B725AC4B3E001F4D74 /* ぎ.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D165425AC4B3D001F4D74 /* ぎ.aif */; };
+		214D16B825AC4B3E001F4D74 /* ぽ.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D165525AC4B3D001F4D74 /* ぽ.aif */; };
+		214D16B925AC4B3E001F4D74 /* る.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D165625AC4B3D001F4D74 /* る.aif */; };
+		214D16BA25AC4B3E001F4D74 /* 6.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D165725AC4B3D001F4D74 /* 6.aif */; };
+		214D16BB25AC4B3E001F4D74 /* て.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D165825AC4B3D001F4D74 /* て.aif */; };
+		214D16BC25AC4B3E001F4D74 /* つ.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D165925AC4B3D001F4D74 /* つ.aif */; };
+		214D16BD25AC4B3E001F4D74 /* 4.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D165A25AC4B3D001F4D74 /* 4.aif */; };
+		214D16BE25AC4B3E001F4D74 /* ら.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D165B25AC4B3D001F4D74 /* ら.aif */; };
+		214D16BF25AC4B3E001F4D74 /* ぼ.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D165C25AC4B3D001F4D74 /* ぼ.aif */; };
+		214D16C025AC4B3E001F4D74 /* 5.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D165D25AC4B3D001F4D74 /* 5.aif */; };
+		214D16C125AC4B3E001F4D74 /* よ.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D165E25AC4B3D001F4D74 /* よ.aif */; };
+		214D16C225AC4B3E001F4D74 /* ひ.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D165F25AC4B3D001F4D74 /* ひ.aif */; };
+		214D16C325AC4B3E001F4D74 /* ち.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D166025AC4B3D001F4D74 /* ち.aif */; };
+		214D16C425AC4B3E001F4D74 /* ざ.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D166125AC4B3D001F4D74 /* ざ.aif */; };
+		214D16C525AC4B3E001F4D74 /* れ.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D166225AC4B3D001F4D74 /* れ.aif */; };
+		214D16C625AC4B3E001F4D74 /* 1.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D166325AC4B3D001F4D74 /* 1.aif */; };
+		214D16C725AC4B3E001F4D74 /* ば.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D166425AC4B3D001F4D74 /* ば.aif */; };
+		214D16C825AC4B3E001F4D74 /* ろ.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D166525AC4B3D001F4D74 /* ろ.aif */; };
+		214D16C925AC4B3E001F4D74 /* 0.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D166625AC4B3D001F4D74 /* 0.aif */; };
+		214D16CA25AC4B3E001F4D74 /* ふ.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D166725AC4B3D001F4D74 /* ふ.aif */; };
+		214D16CB25AC4B3E001F4D74 /* 2.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D166825AC4B3D001F4D74 /* 2.aif */; };
+		214D16CC25AC4B3E001F4D74 /* わ.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D166925AC4B3D001F4D74 /* わ.aif */; };
+		214D16CD25AC4B3E001F4D74 /* ず.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D166A25AC4B3D001F4D74 /* ず.aif */; };
+		214D16CE25AC4B3E001F4D74 /* 月.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D166B25AC4B3D001F4D74 /* 月.aif */; };
+		214D16CF25AC4B3E001F4D74 /* ぱ.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D166C25AC4B3D001F4D74 /* ぱ.aif */; };
+		214D16D025AC4B3E001F4D74 /* 3.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D166D25AC4B3D001F4D74 /* 3.aif */; };
+		214D16D125AC4B3E001F4D74 /* っ.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D166E25AC4B3D001F4D74 /* っ.aif */; };
+		214D16D425AC4CC1001F4D74 /* pop.aif in Resources */ = {isa = PBXBuildFile; fileRef = 214D16D325AC4CC1001F4D74 /* pop.aif */; };
+		214D16DA25AC4DBC001F4D74 /* Image_Classifier.mlmodel in Sources */ = {isa = PBXBuildFile; fileRef = 214D16D925AC4DBC001F4D74 /* Image_Classifier.mlmodel */; };
+		21520E29245935EC0049C539 /* BotterImageClassifier.mlmodel in Sources */ = {isa = PBXBuildFile; fileRef = 21520E28245935EC0049C539 /* BotterImageClassifier.mlmodel */; };
+		21602E86246531F6006C7E62 /* Settings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21602E85246531F6006C7E62 /* Settings.swift */; };
+		2189F04A24554ED600E90F45 /* 超NO_IMAGE.png in Resources */ = {isa = PBXBuildFile; fileRef = 2189F04924554ED600E90F45 /* 超NO_IMAGE.png */; };
+		21B8B1762463F82300F39023 /* messegeCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21B8B1752463F82300F39023 /* messegeCell.swift */; };
+		21B8B1782463F82A00F39023 /* ShowViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21B8B1772463F82A00F39023 /* ShowViewController.swift */; };
+		21B8B17A2463F84200F39023 /* MyCustomeData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21B8B1792463F84200F39023 /* MyCustomeData.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		2120F73F2452CB880014609B /* Botter Chat.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Botter Chat.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		2120F7422452CB880014609B /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		2120F7442452CB880014609B /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		2120F7482452CB880014609B /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		2120F74B2452CB880014609B /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		2120F74D2452CB8A0014609B /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		2120F7502452CB8A0014609B /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		2120F7522452CB8A0014609B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		212B0D4A246507DF00A0C9C6 /* ボッター.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "ボッター.png"; sourceTree = "<group>"; };
+		212B0D4B246507DF00A0C9C6 /* あなた.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "あなた.png"; sourceTree = "<group>"; };
+		214D160C25AC4B3D001F4D74 /* の.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "の.aif"; sourceTree = "<group>"; };
+		214D160D25AC4B3D001F4D74 /* ゃ.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "ゃ.aif"; sourceTree = "<group>"; };
+		214D160E25AC4B3D001F4D74 /* 分.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "分.aif"; sourceTree = "<group>"; };
+		214D160F25AC4B3D001F4D74 /* ぶ.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "ぶ.aif"; sourceTree = "<group>"; };
+		214D161025AC4B3D001F4D74 /* ぐ.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "ぐ.aif"; sourceTree = "<group>"; };
+		214D161125AC4B3D001F4D74 /* も.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "も.aif"; sourceTree = "<group>"; };
+		214D161225AC4B3D001F4D74 /* へ.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "へ.aif"; sourceTree = "<group>"; };
+		214D161325AC4B3D001F4D74 /* は.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "は.aif"; sourceTree = "<group>"; };
+		214D161425AC4B3D001F4D74 /* ね.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "ね.aif"; sourceTree = "<group>"; };
+		214D161525AC4B3D001F4D74 /* む.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "む.aif"; sourceTree = "<group>"; };
+		214D161625AC4B3D001F4D74 /* ぷ.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "ぷ.aif"; sourceTree = "<group>"; };
+		214D161725AC4B3D001F4D74 /* め.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "め.aif"; sourceTree = "<group>"; };
+		214D161825AC4B3D001F4D74 /* ほ.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "ほ.aif"; sourceTree = "<group>"; };
+		214D161925AC4B3D001F4D74 /* ぬ.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "ぬ.aif"; sourceTree = "<group>"; };
+		214D161A25AC4B3D001F4D74 /* み.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "み.aif"; sourceTree = "<group>"; };
+		214D161B25AC4B3D001F4D74 /* と.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "と.aif"; sourceTree = "<group>"; };
+		214D161C25AC4B3D001F4D74 /* を.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "を.aif"; sourceTree = "<group>"; };
+		214D161D25AC4B3D001F4D74 /* 8.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = 8.aif; sourceTree = "<group>"; };
+		214D161E25AC4B3D001F4D74 /* ゅ.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "ゅ.aif"; sourceTree = "<group>"; };
+		214D161F25AC4B3D001F4D74 /* べ.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "べ.aif"; sourceTree = "<group>"; };
+		214D162025AC4B3D001F4D74 /* 9.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = 9.aif; sourceTree = "<group>"; };
+		214D162125AC4B3D001F4D74 /* や.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "や.aif"; sourceTree = "<group>"; };
+		214D162225AC4B3D001F4D74 /* ん.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "ん.aif"; sourceTree = "<group>"; };
+		214D162325AC4B3D001F4D74 /* じ.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "じ.aif"; sourceTree = "<group>"; };
+		214D162425AC4B3D001F4D74 /* ま.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "ま.aif"; sourceTree = "<group>"; };
+		214D162525AC4B3D001F4D74 /* に.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "に.aif"; sourceTree = "<group>"; };
+		214D162625AC4B3D001F4D74 /* ゆ.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "ゆ.aif"; sourceTree = "<group>"; };
+		214D162725AC4B3D001F4D74 /* ぺ.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "ぺ.aif"; sourceTree = "<group>"; };
+		214D162825AC4B3D001F4D74 /* ぢ.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "ぢ.aif"; sourceTree = "<group>"; };
+		214D162925AC4B3D001F4D74 /* ぜ.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "ぜ.aif"; sourceTree = "<group>"; };
+		214D162A25AC4B3D001F4D74 /* ょ.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "ょ.aif"; sourceTree = "<group>"; };
+		214D162B25AC4B3D001F4D74 /* な.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "な.aif"; sourceTree = "<group>"; };
+		214D162C25AC4B3D001F4D74 /* せ.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "せ.aif"; sourceTree = "<group>"; };
+		214D162D25AC4B3D001F4D74 /* 9\.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "9\\.aif"; sourceTree = "<group>"; };
+		214D162E25AC4B3D001F4D74 /* き.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "き.aif"; sourceTree = "<group>"; };
+		214D162F25AC4B3D001F4D74 /* く.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "く.aif"; sourceTree = "<group>"; };
+		214D163025AC4B3D001F4D74 /* で.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "で.aif"; sourceTree = "<group>"; };
+		214D163125AC4B3D001F4D74 /* す.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "す.aif"; sourceTree = "<group>"; };
+		214D163225AC4B3D001F4D74 /* お.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "お.aif"; sourceTree = "<group>"; };
+		214D163325AC4B3D001F4D74 /* そ.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "そ.aif"; sourceTree = "<group>"; };
+		214D163425AC4B3D001F4D74 /* び.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "び.aif"; sourceTree = "<group>"; };
+		214D163525AC4B3D001F4D74 /* ぞ.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "ぞ.aif"; sourceTree = "<group>"; };
+		214D163625AC4B3D001F4D74 /* か.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "か.aif"; sourceTree = "<group>"; };
+		214D163725AC4B3D001F4D74 /* ぉ.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "ぉ.aif"; sourceTree = "<group>"; };
+		214D163825AC4B3D001F4D74 /* ぴ.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "ぴ.aif"; sourceTree = "<group>"; };
+		214D163925AC4B3D001F4D74 /* げ.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "げ.aif"; sourceTree = "<group>"; };
+		214D163A25AC4B3D001F4D74 /* た.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "た.aif"; sourceTree = "<group>"; };
+		214D163B25AC4B3D001F4D74 /* え.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "え.aif"; sourceTree = "<group>"; };
+		214D163C25AC4B3D001F4D74 /* ぅ.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "ぅ.aif"; sourceTree = "<group>"; };
+		214D163D25AC4B3D001F4D74 /* 秒.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "秒.aif"; sourceTree = "<group>"; };
+		214D163E25AC4B3D001F4D74 /* ど.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "ど.aif"; sourceTree = "<group>"; };
+		214D163F25AC4B3D001F4D74 /* こ.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "こ.aif"; sourceTree = "<group>"; };
+		214D164025AC4B3D001F4D74 /* い.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "い.aif"; sourceTree = "<group>"; };
+		214D164125AC4B3D001F4D74 /* う.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "う.aif"; sourceTree = "<group>"; };
+		214D164225AC4B3D001F4D74 /* け.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "け.aif"; sourceTree = "<group>"; };
+		214D164325AC4B3D001F4D74 /* が.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "が.aif"; sourceTree = "<group>"; };
+		214D164425AC4B3D001F4D74 /* 日.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "日.aif"; sourceTree = "<group>"; };
+		214D164525AC4B3D001F4D74 /* づ.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "づ.aif"; sourceTree = "<group>"; };
+		214D164625AC4B3D001F4D74 /* ぇ.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "ぇ.aif"; sourceTree = "<group>"; };
+		214D164725AC4B3D001F4D74 /* ぃ.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "ぃ.aif"; sourceTree = "<group>"; };
+		214D164825AC4B3D001F4D74 /* だ.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "だ.aif"; sourceTree = "<group>"; };
+		214D164925AC4B3D001F4D74 /* あ.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "あ.aif"; sourceTree = "<group>"; };
+		214D164A25AC4B3D001F4D74 /* 年.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "年.aif"; sourceTree = "<group>"; };
+		214D164B25AC4B3D001F4D74 /* さ.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "さ.aif"; sourceTree = "<group>"; };
+		214D164C25AC4B3D001F4D74 /* し.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "し.aif"; sourceTree = "<group>"; };
+		214D164D25AC4B3D001F4D74 /* ご.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "ご.aif"; sourceTree = "<group>"; };
+		214D164E25AC4B3D001F4D74 /* MySpeek.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = MySpeek.swift; sourceTree = "<group>"; };
+		214D164F25AC4B3D001F4D74 /* ゔ.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "ゔ.aif"; sourceTree = "<group>"; };
+		214D165025AC4B3D001F4D74 /* ぁ.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "ぁ.aif"; sourceTree = "<group>"; };
+		214D165125AC4B3D001F4D74 /* 時.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "時.aif"; sourceTree = "<group>"; };
+		214D165225AC4B3D001F4D74 /* り.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "り.aif"; sourceTree = "<group>"; };
+		214D165325AC4B3D001F4D74 /* 7.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = 7.aif; sourceTree = "<group>"; };
+		214D165425AC4B3D001F4D74 /* ぎ.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "ぎ.aif"; sourceTree = "<group>"; };
+		214D165525AC4B3D001F4D74 /* ぽ.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "ぽ.aif"; sourceTree = "<group>"; };
+		214D165625AC4B3D001F4D74 /* る.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "る.aif"; sourceTree = "<group>"; };
+		214D165725AC4B3D001F4D74 /* 6.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = 6.aif; sourceTree = "<group>"; };
+		214D165825AC4B3D001F4D74 /* て.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "て.aif"; sourceTree = "<group>"; };
+		214D165925AC4B3D001F4D74 /* つ.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "つ.aif"; sourceTree = "<group>"; };
+		214D165A25AC4B3D001F4D74 /* 4.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = 4.aif; sourceTree = "<group>"; };
+		214D165B25AC4B3D001F4D74 /* ら.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "ら.aif"; sourceTree = "<group>"; };
+		214D165C25AC4B3D001F4D74 /* ぼ.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "ぼ.aif"; sourceTree = "<group>"; };
+		214D165D25AC4B3D001F4D74 /* 5.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = 5.aif; sourceTree = "<group>"; };
+		214D165E25AC4B3D001F4D74 /* よ.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "よ.aif"; sourceTree = "<group>"; };
+		214D165F25AC4B3D001F4D74 /* ひ.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "ひ.aif"; sourceTree = "<group>"; };
+		214D166025AC4B3D001F4D74 /* ち.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "ち.aif"; sourceTree = "<group>"; };
+		214D166125AC4B3D001F4D74 /* ざ.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "ざ.aif"; sourceTree = "<group>"; };
+		214D166225AC4B3D001F4D74 /* れ.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "れ.aif"; sourceTree = "<group>"; };
+		214D166325AC4B3D001F4D74 /* 1.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = 1.aif; sourceTree = "<group>"; };
+		214D166425AC4B3D001F4D74 /* ば.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "ば.aif"; sourceTree = "<group>"; };
+		214D166525AC4B3D001F4D74 /* ろ.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "ろ.aif"; sourceTree = "<group>"; };
+		214D166625AC4B3D001F4D74 /* 0.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = 0.aif; sourceTree = "<group>"; };
+		214D166725AC4B3D001F4D74 /* ふ.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "ふ.aif"; sourceTree = "<group>"; };
+		214D166825AC4B3D001F4D74 /* 2.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = 2.aif; sourceTree = "<group>"; };
+		214D166925AC4B3D001F4D74 /* わ.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "わ.aif"; sourceTree = "<group>"; };
+		214D166A25AC4B3D001F4D74 /* ず.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "ず.aif"; sourceTree = "<group>"; };
+		214D166B25AC4B3D001F4D74 /* 月.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "月.aif"; sourceTree = "<group>"; };
+		214D166C25AC4B3D001F4D74 /* ぱ.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "ぱ.aif"; sourceTree = "<group>"; };
+		214D166D25AC4B3D001F4D74 /* 3.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = 3.aif; sourceTree = "<group>"; };
+		214D166E25AC4B3D001F4D74 /* っ.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = "っ.aif"; sourceTree = "<group>"; };
+		214D16D325AC4CC1001F4D74 /* pop.aif */ = {isa = PBXFileReference; lastKnownFileType = file; path = pop.aif; sourceTree = "<group>"; };
+		214D16D925AC4DBC001F4D74 /* Image_Classifier.mlmodel */ = {isa = PBXFileReference; lastKnownFileType = file.mlmodel; path = Image_Classifier.mlmodel; sourceTree = "<group>"; };
+		21520E28245935EC0049C539 /* BotterImageClassifier.mlmodel */ = {isa = PBXFileReference; lastKnownFileType = file.mlmodel; path = BotterImageClassifier.mlmodel; sourceTree = "<group>"; };
+		21602E85246531F6006C7E62 /* Settings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Settings.swift; sourceTree = "<group>"; };
+		2189F04924554ED600E90F45 /* 超NO_IMAGE.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "超NO_IMAGE.png"; sourceTree = "<group>"; };
+		21B8B1752463F82300F39023 /* messegeCell.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = messegeCell.swift; sourceTree = "<group>"; };
+		21B8B1772463F82A00F39023 /* ShowViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ShowViewController.swift; sourceTree = "<group>"; };
+		21B8B1792463F84200F39023 /* MyCustomeData.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = MyCustomeData.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		2120F73C2452CB880014609B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		2120F7362452CB880014609B = {
+			isa = PBXGroup;
+			children = (
+				2120F7412452CB880014609B /* Botter Chat */,
+				2120F7402452CB880014609B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		2120F7402452CB880014609B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				2120F73F2452CB880014609B /* Botter Chat.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		2120F7412452CB880014609B /* Botter Chat */ = {
+			isa = PBXGroup;
+			children = (
+				2120F7422452CB880014609B /* AppDelegate.swift */,
+				2120F7442452CB880014609B /* SceneDelegate.swift */,
+				2120F7482452CB880014609B /* ViewController.swift */,
+				21B8B1772463F82A00F39023 /* ShowViewController.swift */,
+				21B8B1752463F82300F39023 /* messegeCell.swift */,
+				21B8B1792463F84200F39023 /* MyCustomeData.swift */,
+				21602E85246531F6006C7E62 /* Settings.swift */,
+				214D160B25AC4B3D001F4D74 /* Sounds */,
+				2189F04924554ED600E90F45 /* 超NO_IMAGE.png */,
+				212B0D4B246507DF00A0C9C6 /* あなた.png */,
+				212B0D4A246507DF00A0C9C6 /* ボッター.png */,
+				214D16D925AC4DBC001F4D74 /* Image_Classifier.mlmodel */,
+				21520E28245935EC0049C539 /* BotterImageClassifier.mlmodel */,
+				2120F74A2452CB880014609B /* Main.storyboard */,
+				2120F74D2452CB8A0014609B /* Assets.xcassets */,
+				2120F74F2452CB8A0014609B /* LaunchScreen.storyboard */,
+				2120F7522452CB8A0014609B /* Info.plist */,
+			);
+			path = "Botter Chat";
+			sourceTree = "<group>";
+		};
+		214D160B25AC4B3D001F4D74 /* Sounds */ = {
+			isa = PBXGroup;
+			children = (
+				214D164E25AC4B3D001F4D74 /* MySpeek.swift */,
+				214D16D325AC4CC1001F4D74 /* pop.aif */,
+				214D160C25AC4B3D001F4D74 /* の.aif */,
+				214D160D25AC4B3D001F4D74 /* ゃ.aif */,
+				214D160E25AC4B3D001F4D74 /* 分.aif */,
+				214D160F25AC4B3D001F4D74 /* ぶ.aif */,
+				214D161025AC4B3D001F4D74 /* ぐ.aif */,
+				214D161125AC4B3D001F4D74 /* も.aif */,
+				214D161225AC4B3D001F4D74 /* へ.aif */,
+				214D161325AC4B3D001F4D74 /* は.aif */,
+				214D161425AC4B3D001F4D74 /* ね.aif */,
+				214D161525AC4B3D001F4D74 /* む.aif */,
+				214D161625AC4B3D001F4D74 /* ぷ.aif */,
+				214D161725AC4B3D001F4D74 /* め.aif */,
+				214D161825AC4B3D001F4D74 /* ほ.aif */,
+				214D161925AC4B3D001F4D74 /* ぬ.aif */,
+				214D161A25AC4B3D001F4D74 /* み.aif */,
+				214D161B25AC4B3D001F4D74 /* と.aif */,
+				214D161C25AC4B3D001F4D74 /* を.aif */,
+				214D161D25AC4B3D001F4D74 /* 8.aif */,
+				214D161E25AC4B3D001F4D74 /* ゅ.aif */,
+				214D161F25AC4B3D001F4D74 /* べ.aif */,
+				214D162025AC4B3D001F4D74 /* 9.aif */,
+				214D162125AC4B3D001F4D74 /* や.aif */,
+				214D162225AC4B3D001F4D74 /* ん.aif */,
+				214D162325AC4B3D001F4D74 /* じ.aif */,
+				214D162425AC4B3D001F4D74 /* ま.aif */,
+				214D162525AC4B3D001F4D74 /* に.aif */,
+				214D162625AC4B3D001F4D74 /* ゆ.aif */,
+				214D162725AC4B3D001F4D74 /* ぺ.aif */,
+				214D162825AC4B3D001F4D74 /* ぢ.aif */,
+				214D162925AC4B3D001F4D74 /* ぜ.aif */,
+				214D162A25AC4B3D001F4D74 /* ょ.aif */,
+				214D162B25AC4B3D001F4D74 /* な.aif */,
+				214D162C25AC4B3D001F4D74 /* せ.aif */,
+				214D162D25AC4B3D001F4D74 /* 9\.aif */,
+				214D162E25AC4B3D001F4D74 /* き.aif */,
+				214D162F25AC4B3D001F4D74 /* く.aif */,
+				214D163025AC4B3D001F4D74 /* で.aif */,
+				214D163125AC4B3D001F4D74 /* す.aif */,
+				214D163225AC4B3D001F4D74 /* お.aif */,
+				214D163325AC4B3D001F4D74 /* そ.aif */,
+				214D163425AC4B3D001F4D74 /* び.aif */,
+				214D163525AC4B3D001F4D74 /* ぞ.aif */,
+				214D163625AC4B3D001F4D74 /* か.aif */,
+				214D163725AC4B3D001F4D74 /* ぉ.aif */,
+				214D163825AC4B3D001F4D74 /* ぴ.aif */,
+				214D163925AC4B3D001F4D74 /* げ.aif */,
+				214D163A25AC4B3D001F4D74 /* た.aif */,
+				214D163B25AC4B3D001F4D74 /* え.aif */,
+				214D163C25AC4B3D001F4D74 /* ぅ.aif */,
+				214D163D25AC4B3D001F4D74 /* 秒.aif */,
+				214D163E25AC4B3D001F4D74 /* ど.aif */,
+				214D163F25AC4B3D001F4D74 /* こ.aif */,
+				214D164025AC4B3D001F4D74 /* い.aif */,
+				214D164125AC4B3D001F4D74 /* う.aif */,
+				214D164225AC4B3D001F4D74 /* け.aif */,
+				214D164325AC4B3D001F4D74 /* が.aif */,
+				214D164425AC4B3D001F4D74 /* 日.aif */,
+				214D164525AC4B3D001F4D74 /* づ.aif */,
+				214D164625AC4B3D001F4D74 /* ぇ.aif */,
+				214D164725AC4B3D001F4D74 /* ぃ.aif */,
+				214D164825AC4B3D001F4D74 /* だ.aif */,
+				214D164925AC4B3D001F4D74 /* あ.aif */,
+				214D164A25AC4B3D001F4D74 /* 年.aif */,
+				214D164B25AC4B3D001F4D74 /* さ.aif */,
+				214D164C25AC4B3D001F4D74 /* し.aif */,
+				214D164D25AC4B3D001F4D74 /* ご.aif */,
+				214D164F25AC4B3D001F4D74 /* ゔ.aif */,
+				214D165025AC4B3D001F4D74 /* ぁ.aif */,
+				214D165125AC4B3D001F4D74 /* 時.aif */,
+				214D165225AC4B3D001F4D74 /* り.aif */,
+				214D165325AC4B3D001F4D74 /* 7.aif */,
+				214D165425AC4B3D001F4D74 /* ぎ.aif */,
+				214D165525AC4B3D001F4D74 /* ぽ.aif */,
+				214D165625AC4B3D001F4D74 /* る.aif */,
+				214D165725AC4B3D001F4D74 /* 6.aif */,
+				214D165825AC4B3D001F4D74 /* て.aif */,
+				214D165925AC4B3D001F4D74 /* つ.aif */,
+				214D165A25AC4B3D001F4D74 /* 4.aif */,
+				214D165B25AC4B3D001F4D74 /* ら.aif */,
+				214D165C25AC4B3D001F4D74 /* ぼ.aif */,
+				214D165D25AC4B3D001F4D74 /* 5.aif */,
+				214D165E25AC4B3D001F4D74 /* よ.aif */,
+				214D165F25AC4B3D001F4D74 /* ひ.aif */,
+				214D166025AC4B3D001F4D74 /* ち.aif */,
+				214D166125AC4B3D001F4D74 /* ざ.aif */,
+				214D166225AC4B3D001F4D74 /* れ.aif */,
+				214D166325AC4B3D001F4D74 /* 1.aif */,
+				214D166425AC4B3D001F4D74 /* ば.aif */,
+				214D166525AC4B3D001F4D74 /* ろ.aif */,
+				214D166625AC4B3D001F4D74 /* 0.aif */,
+				214D166725AC4B3D001F4D74 /* ふ.aif */,
+				214D166825AC4B3D001F4D74 /* 2.aif */,
+				214D166925AC4B3D001F4D74 /* わ.aif */,
+				214D166A25AC4B3D001F4D74 /* ず.aif */,
+				214D166B25AC4B3D001F4D74 /* 月.aif */,
+				214D166C25AC4B3D001F4D74 /* ぱ.aif */,
+				214D166D25AC4B3D001F4D74 /* 3.aif */,
+				214D166E25AC4B3D001F4D74 /* っ.aif */,
+			);
+			path = Sounds;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2120F73E2452CB880014609B /* Botter Chat */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2120F7552452CB8A0014609B /* Build configuration list for PBXNativeTarget "Botter Chat" */;
+			buildPhases = (
+				2120F73B2452CB880014609B /* Sources */,
+				2120F73C2452CB880014609B /* Frameworks */,
+				2120F73D2452CB880014609B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Botter Chat";
+			productName = "Botter Chat";
+			productReference = 2120F73F2452CB880014609B /* Botter Chat.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		2120F7372452CB880014609B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1140;
+				LastUpgradeCheck = 1140;
+				ORGANIZATIONNAME = "Shuntaro Kasatani";
+				TargetAttributes = {
+					2120F73E2452CB880014609B = {
+						CreatedOnToolsVersion = 11.4;
+					};
+				};
+			};
+			buildConfigurationList = 2120F73A2452CB880014609B /* Build configuration list for PBXProject "Botter Chat" */;
+			compatibilityVersion = "Xcode 9.3";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 2120F7362452CB880014609B;
+			productRefGroup = 2120F7402452CB880014609B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				2120F73E2452CB880014609B /* Botter Chat */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		2120F73D2452CB880014609B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				214D16D025AC4B3E001F4D74 /* 3.aif in Resources */,
+				214D16CC25AC4B3E001F4D74 /* わ.aif in Resources */,
+				214D16BE25AC4B3E001F4D74 /* ら.aif in Resources */,
+				214D16B725AC4B3E001F4D74 /* ぎ.aif in Resources */,
+				214D16B625AC4B3E001F4D74 /* 7.aif in Resources */,
+				214D16B025AC4B3E001F4D74 /* ご.aif in Resources */,
+				214D16AD25AC4B3E001F4D74 /* 年.aif in Resources */,
+				214D16AA25AC4B3E001F4D74 /* ぃ.aif in Resources */,
+				214D16C325AC4B3E001F4D74 /* ち.aif in Resources */,
+				214D16C525AC4B3E001F4D74 /* れ.aif in Resources */,
+				214D16C725AC4B3E001F4D74 /* ば.aif in Resources */,
+				214D169425AC4B3E001F4D74 /* す.aif in Resources */,
+				214D168B25AC4B3E001F4D74 /* ぢ.aif in Resources */,
+				214D16A225AC4B3E001F4D74 /* こ.aif in Resources */,
+				214D168925AC4B3E001F4D74 /* ゆ.aif in Resources */,
+				214D167225AC4B3D001F4D74 /* ぶ.aif in Resources */,
+				214D16C125AC4B3E001F4D74 /* よ.aif in Resources */,
+				212B0D4D246507DF00A0C9C6 /* あなた.png in Resources */,
+				214D16A025AC4B3E001F4D74 /* 秒.aif in Resources */,
+				214D16C825AC4B3E001F4D74 /* ろ.aif in Resources */,
+				214D167625AC4B3E001F4D74 /* は.aif in Resources */,
+				214D16AE25AC4B3E001F4D74 /* さ.aif in Resources */,
+				214D16D125AC4B3E001F4D74 /* っ.aif in Resources */,
+				214D16C025AC4B3E001F4D74 /* 5.aif in Resources */,
+				214D168025AC4B3E001F4D74 /* 8.aif in Resources */,
+				214D169225AC4B3E001F4D74 /* く.aif in Resources */,
+				214D167F25AC4B3E001F4D74 /* を.aif in Resources */,
+				214D16D425AC4CC1001F4D74 /* pop.aif in Resources */,
+				214D16B425AC4B3E001F4D74 /* 時.aif in Resources */,
+				214D169E25AC4B3E001F4D74 /* え.aif in Resources */,
+				214D168E25AC4B3E001F4D74 /* な.aif in Resources */,
+				214D169825AC4B3E001F4D74 /* ぞ.aif in Resources */,
+				214D167825AC4B3E001F4D74 /* む.aif in Resources */,
+				214D16CD25AC4B3E001F4D74 /* ず.aif in Resources */,
+				214D16C425AC4B3E001F4D74 /* ざ.aif in Resources */,
+				214D167525AC4B3E001F4D74 /* へ.aif in Resources */,
+				214D169525AC4B3E001F4D74 /* お.aif in Resources */,
+				2189F04A24554ED600E90F45 /* 超NO_IMAGE.png in Resources */,
+				214D167B25AC4B3E001F4D74 /* ほ.aif in Resources */,
+				214D16A325AC4B3E001F4D74 /* い.aif in Resources */,
+				214D167A25AC4B3E001F4D74 /* め.aif in Resources */,
+				214D168625AC4B3E001F4D74 /* じ.aif in Resources */,
+				214D16AF25AC4B3E001F4D74 /* し.aif in Resources */,
+				212B0D4C246507DF00A0C9C6 /* ボッター.png in Resources */,
+				214D16BF25AC4B3E001F4D74 /* ぼ.aif in Resources */,
+				214D169D25AC4B3E001F4D74 /* た.aif in Resources */,
+				214D16CB25AC4B3E001F4D74 /* 2.aif in Resources */,
+				214D169725AC4B3E001F4D74 /* び.aif in Resources */,
+				214D169F25AC4B3E001F4D74 /* ぅ.aif in Resources */,
+				214D169125AC4B3E001F4D74 /* き.aif in Resources */,
+				214D16BB25AC4B3E001F4D74 /* て.aif in Resources */,
+				214D16B225AC4B3E001F4D74 /* ゔ.aif in Resources */,
+				214D167325AC4B3D001F4D74 /* ぐ.aif in Resources */,
+				214D16AC25AC4B3E001F4D74 /* あ.aif in Resources */,
+				214D169625AC4B3E001F4D74 /* そ.aif in Resources */,
+				214D16A525AC4B3E001F4D74 /* け.aif in Resources */,
+				214D167925AC4B3E001F4D74 /* ぷ.aif in Resources */,
+				214D16CA25AC4B3E001F4D74 /* ふ.aif in Resources */,
+				214D16CE25AC4B3E001F4D74 /* 月.aif in Resources */,
+				214D16C925AC4B3E001F4D74 /* 0.aif in Resources */,
+				214D16CF25AC4B3E001F4D74 /* ぱ.aif in Resources */,
+				214D169B25AC4B3E001F4D74 /* ぴ.aif in Resources */,
+				214D168825AC4B3E001F4D74 /* に.aif in Resources */,
+				214D16A825AC4B3E001F4D74 /* づ.aif in Resources */,
+				214D169C25AC4B3E001F4D74 /* げ.aif in Resources */,
+				214D168225AC4B3E001F4D74 /* べ.aif in Resources */,
+				214D16B925AC4B3E001F4D74 /* る.aif in Resources */,
+				214D169325AC4B3E001F4D74 /* で.aif in Resources */,
+				214D168125AC4B3E001F4D74 /* ゅ.aif in Resources */,
+				214D167E25AC4B3E001F4D74 /* と.aif in Resources */,
+				214D16C225AC4B3E001F4D74 /* ひ.aif in Resources */,
+				214D16B325AC4B3E001F4D74 /* ぁ.aif in Resources */,
+				214D16BC25AC4B3E001F4D74 /* つ.aif in Resources */,
+				214D167125AC4B3D001F4D74 /* 分.aif in Resources */,
+				2120F7512452CB8A0014609B /* LaunchScreen.storyboard in Resources */,
+				214D168325AC4B3E001F4D74 /* 9.aif in Resources */,
+				214D16BA25AC4B3E001F4D74 /* 6.aif in Resources */,
+				214D168725AC4B3E001F4D74 /* ま.aif in Resources */,
+				214D169025AC4B3E001F4D74 /* 9\.aif in Resources */,
+				214D169A25AC4B3E001F4D74 /* ぉ.aif in Resources */,
+				214D168D25AC4B3E001F4D74 /* ょ.aif in Resources */,
+				2120F74E2452CB8A0014609B /* Assets.xcassets in Resources */,
+				214D16A425AC4B3E001F4D74 /* う.aif in Resources */,
+				2120F74C2452CB880014609B /* Main.storyboard in Resources */,
+				214D167D25AC4B3E001F4D74 /* み.aif in Resources */,
+				214D168A25AC4B3E001F4D74 /* ぺ.aif in Resources */,
+				214D16B825AC4B3E001F4D74 /* ぽ.aif in Resources */,
+				214D168525AC4B3E001F4D74 /* ん.aif in Resources */,
+				214D16A725AC4B3E001F4D74 /* 日.aif in Resources */,
+				214D167425AC4B3D001F4D74 /* も.aif in Resources */,
+				214D168425AC4B3E001F4D74 /* や.aif in Resources */,
+				214D167725AC4B3E001F4D74 /* ね.aif in Resources */,
+				214D169925AC4B3E001F4D74 /* か.aif in Resources */,
+				214D16C625AC4B3E001F4D74 /* 1.aif in Resources */,
+				214D16A125AC4B3E001F4D74 /* ど.aif in Resources */,
+				214D16A925AC4B3E001F4D74 /* ぇ.aif in Resources */,
+				214D16BD25AC4B3E001F4D74 /* 4.aif in Resources */,
+				214D168C25AC4B3E001F4D74 /* ぜ.aif in Resources */,
+				214D16B525AC4B3E001F4D74 /* り.aif in Resources */,
+				214D16AB25AC4B3E001F4D74 /* だ.aif in Resources */,
+				214D167025AC4B3D001F4D74 /* ゃ.aif in Resources */,
+				214D16A625AC4B3E001F4D74 /* が.aif in Resources */,
+				214D168F25AC4B3E001F4D74 /* せ.aif in Resources */,
+				214D166F25AC4B3D001F4D74 /* の.aif in Resources */,
+				214D167C25AC4B3E001F4D74 /* ぬ.aif in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2120F73B2452CB880014609B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				214D16B125AC4B3E001F4D74 /* MySpeek.swift in Sources */,
+				2120F7432452CB880014609B /* AppDelegate.swift in Sources */,
+				21520E29245935EC0049C539 /* BotterImageClassifier.mlmodel in Sources */,
+				2120F7452452CB880014609B /* SceneDelegate.swift in Sources */,
+				21B8B17A2463F84200F39023 /* MyCustomeData.swift in Sources */,
+				2120F7492452CB880014609B /* ViewController.swift in Sources */,
+				21602E86246531F6006C7E62 /* Settings.swift in Sources */,
+				21B8B1762463F82300F39023 /* messegeCell.swift in Sources */,
+				21B8B1782463F82A00F39023 /* ShowViewController.swift in Sources */,
+				214D16DA25AC4DBC001F4D74 /* Image_Classifier.mlmodel in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		2120F74A2452CB880014609B /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				2120F74B2452CB880014609B /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		2120F74F2452CB8A0014609B /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				2120F7502452CB8A0014609B /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		2120F7532452CB8A0014609B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.4;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		2120F7542452CB8A0014609B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.4;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		2120F7562452CB8A0014609B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = FW8567YA4Q;
+				INFOPLIST_FILE = "Botter Chat/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "shuntar.Botter-Chat";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		2120F7572452CB8A0014609B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = FW8567YA4Q;
+				INFOPLIST_FILE = "Botter Chat/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "shuntar.Botter-Chat";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2120F73A2452CB880014609B /* Build configuration list for PBXProject "Botter Chat" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2120F7532452CB8A0014609B /* Debug */,
+				2120F7542452CB8A0014609B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2120F7552452CB8A0014609B /* Build configuration list for PBXNativeTarget "Botter Chat" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2120F7562452CB8A0014609B /* Debug */,
+				2120F7572452CB8A0014609B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 2120F7372452CB880014609B /* Project object */;
+}
